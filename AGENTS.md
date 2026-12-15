@@ -7,7 +7,7 @@ Preserve unrelated work and use a focused branch for repository changes.
 
 These rules apply to PR reviews, together with the repository guidance above.
 The shared technical recipe is maintained in
-[BestBazaar's review library](https://github.com/amtech-digital/bb-nextjs-sxa/blob/develop/docs/prompts/15-code-review.md).
+[BestBazaar's review library](https://github.com/amtech-ds/bb-nextjs-sxa/blob/develop/docs/prompts/15-code-review.md).
 The checks below are self-contained so automated reviews do not depend on
 access to another private repository.
 
